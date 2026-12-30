@@ -88,14 +88,23 @@ const builds = {
 document.querySelectorAll('[data-platform]').forEach(button => {
   button.addEventListener('click', () => {
     const os = button.dataset.platform
+    const en = root.lang === 'en'
+    const notes = os === 'android'
+      ? (en
+        ? ['64-bit: for most phones', '32-bit: for old and low-end phones']
+        : ['64 بیتی: برای اکثر گوشی‌ها', '32 بیتی: برای گوشی‌های ضعیف و قدیمی'])
+      : []
+
     versions.querySelector('h3').textContent = button.getAttribute('aria-label')
     versions.querySelectorAll('a').forEach((link, i) => {
       const [label, file] = builds[os][i]
       link.href = 'https://github.com/KahrobaVPN/KahrobaVPN.github.io/releases/latest/download/' + file
-      link.querySelector('small').textContent = label
+
+      const small = link.querySelector('small')
+      small.style.whiteSpace = 'pre-line'
+      small.textContent = notes[i] ? label + '\n' + notes[i] : label
     })
-    const en = root.lang === 'en'
-    versions.querySelector('.compatibility').textContent = '';
+    versions.querySelector('.compatibility').textContent = ''
     versions.showModal()
   })
 })

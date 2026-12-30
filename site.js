@@ -91,7 +91,7 @@ document.querySelectorAll('[data-platform]').forEach(button => {
     versions.querySelector('h3').textContent = button.getAttribute('aria-label')
     versions.querySelectorAll('a').forEach((link, i) => {
       const [label, file] = builds[os][i]
-      link.href = 'downloads/' + file
+      link.href = 'https://github.com/KahrobaVPN/KahrobaVPN.github.io/releases/latest/download/' + file
       link.querySelector('small').textContent = label
     })
     const en = root.lang === 'en'

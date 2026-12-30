@@ -91,8 +91,8 @@ document.querySelectorAll('[data-platform]').forEach(button => {
     const en = root.lang === 'en'
     const notes = os === 'android'
       ? (en
-        ? ['64-bit: for most phones', '32-bit: for old and low-end phones']
-        : ['64 بیتی: برای اکثر گوشی‌ها', '32 بیتی: برای گوشی‌های ضعیف و قدیمی'])
+        ? ['most phones', 'old and low-end phones']
+        : ['اکثر گوشی ها', 'گوشی های قدیمی'])
       : []
 
     versions.querySelector('h3').textContent = button.getAttribute('aria-label')

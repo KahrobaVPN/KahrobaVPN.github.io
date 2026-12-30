@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="دانلود مستقیم کهربا VPN برای اندروید و ویندوز. وی‌پی‌ان رایگان، بدون تبلیغات و بدون نیاز به ساخت حساب.">
+  <title>کهربا VPN | دانلود برای اندروید و ویندوز</title>
+  <link rel="icon" href="assets/icon.png">
+  <script>
+    let mode
+    try {
+      mode = localStorage.getItem('kahroba-theme')
+      if (localStorage.getItem('kahroba-language') === 'en') {
+        document.documentElement.lang = 'en'
+        document.documentElement.dir = 'ltr'
+      }
+    } catch {}
+    if (mode !== 'light' && mode !== 'dark') mode = 'system'
+    document.documentElement.dataset.theme = mode
+    document.documentElement.dataset.tone = mode === 'system'
+      ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : mode
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/land.js"></script>
+  <script defer src="globe.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <svg aria-hidden="true" width="0" height="0" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="sun" viewBox="0 0 24 24"><path d="M11 1h2v4h-2zM11 19h2v4h-2zM1 11h4v2H1zM19 11h4v2h-4zM4 4h3v3H4zM17 4h3v3h-3zM4 17h3v3H4zM17 17h3v3h-3zM9 7h6v2h2v6h-2v2H9v-2H7V9h2zm1 2v1H9v4h1v1h4v-1h1v-4h-1V9z" fill-rule="evenodd"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M9 2h5v2h-2v2h-1v5h2v2h2v1h5v-2h2v5h-2v2h-2v2h-3v1H8v-2H5v-2H3v-3H2V9h2V6h2V4h3zm0 4H7v2H5v2H4v4h1v3h2v2h2v1h5v-1h3v-2h2v-1h-5v-1h-2v-2h-2v-2H9zM17 2h2v2h2v2h-2v2h-2V6h-2V4h2z"/></symbol>
+    <symbol id="system" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M1 3h22v15h-9v2h4v2H6v-2h4v-2H1zm2 2v10h18V5z"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M11 2h2v10h2v-2h2V8h2v4h-2v2h-2v2h-2v2h-2v-2H9v-2H7v-2H5V8h2v2h2v2h2zM3 17h2v3h14v-3h2v5H3z"/></symbol>
+    <symbol id="win" viewBox="0 0 24 24"><path d="M1 4.2 10.1 3v8H1zm10.6-1.4L23 1.2V11H11.6zM1 12.5h9.1v8L1 19.2zm10.6 0H23v10.3l-11.4-2z"/></symbol>
+    <symbol id="android" viewBox="0 0 32 32"><path fill-rule="evenodd" d="m8 10-3-5 1.4-.8 3.2 5.1A16 16 0 0 1 16 8c2.3 0 4.5.5 6.4 1.3l3.2-5.1L27 5l-3 5a15 15 0 0 1 7 12H1A15 15 0 0 1 8 10zm1 4a1.6 1.6 0 1 0 0 3.2A1.6 1.6 0 1 0 9 14zm14 0a1.6 1.6 0 1 0 0 3.2A1.6 1.6 0 1 0 23 14z"/></symbol>
+    <symbol id="down" viewBox="0 0 20 20"><path d="M2 5h3v3h3v3h4V8h3V5h3v4h-3v3h-3v3H8v-3H5V9H2z"/></symbol>
+    <symbol id="close" viewBox="0 0 20 20"><path d="M2 2h3v3h3v3h4V5h3V2h3v4h-3v3h-2v2h2v3h3v4h-3v-3h-3v-3H8v3H5v3H2v-4h3v-3h2V9H5V6H2z"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a class="brand" href="#top" aria-label="کهربا وی‌پی‌ان">
+      <img width="44" height="44" src="assets/icon.png" alt="">
+      <span dir="ltr">Kahroba VPN</span>
+    </a>
+    <nav aria-label="ابزارها">
+      <label class="language">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
+          <g fill="none"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></g>
+        </svg>
+        <span aria-hidden="true" dir="ltr">FA</span>
+        <svg aria-hidden="true"><use href="#down"/></svg>
+        <select id="language" aria-label="زبان سایت">
+          <option value="fa" lang="fa">فارسی</option>
+          <option value="en" lang="en">English</option>
+        </select>
+      </label>
+      <div class="themes" dir="ltr" role="group" aria-label="انتخاب تم">
+        <button data-mode="dark" title="تیره" aria-label="تم تیره"><svg aria-hidden="true"><use href="#moon"/></svg></button>
+        <button data-mode="system" title="هماهنگ با سیستم" aria-label="هماهنگ با سیستم" aria-pressed="true"><svg aria-hidden="true"><use href="#system"/></svg></button>
+        <button data-mode="light" title="روشن" aria-label="تم روشن"><svg aria-hidden="true"><use href="#sun"/></svg></button>
+      </div>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="name">
+      <div class="copy">
+        <h1 id="name"><b data-en="Kahroba">کهربا</b> <span dir="ltr">VPN</span></h1>
+        <p data-en="Free VPN. No ads. No account required.">فیلتر شکن رایگان بدون نیاز به ساخت حساب و بدون تبلیغات درون برنامه ای</p>
+        <div class="actions">
+          <button type="button" class="download apk" data-platform="android" aria-haspopup="dialog" aria-controls="versions">
+            <svg class="platform" aria-hidden="true"><use href="#android"/></svg>
+            <span><b data-en="For Android">دانلود اندروید</b><small dir="ltr">APK · 64 / 32 BIT</small></span>
+            <svg class="arrow" aria-hidden="true"><use href="#download"/></svg>
+          </button>
+          <button type="button" class="download exe" data-platform="windows" aria-haspopup="dialog" aria-controls="versions">
+            <svg class="platform" aria-hidden="true"><use href="#win"/></svg>
+            <span><b data-en="For Windows">دانلود ویندوز</b><small dir="ltr">EXE · 64 / 32 BIT</small></span>
+            <svg class="arrow" aria-hidden="true"><use href="#download"/></svg>
+          </button>
+        </div>
+        <div class="meta">
+          <span data-en="Version 1.0.0">نسخهٔ ۱.۰.۰</span>
+        </div>
+      </div>
+      <div class="scene" dir="ltr" aria-hidden="true">
+        <div class="shadow"></div>
+        <div class="space">
+          <canvas width="1120" height="968" id="world"></canvas>
+          <div class="object satellite"><img alt="" src="assets/satellite.svg"></div>
+          <div class="object lock"><img alt="" src="assets/lock.svg"></div>
+          <i class="spark"></i><i class="spark"></i><i class="spark"></i><i class="spark"></i><i class="spark"></i>
+        </div>
+      </div>
+    </section>
+    <section id="preview" aria-labelledby="preview-title">
+      <div class="showcase" dir="ltr">
+        <button class="device laptop" data-screen="windows" aria-label="بزرگ‌نمایی نسخهٔ ویندوز">
+          <span class="display"><img src="assets/windows-light.png" alt="نمای برنامهٔ کهربا در ویندوز" width="1000" height="640"></span>
+          <span class="base"></span>
+        </button>
+        <button class="device phone" data-screen="android" aria-label="بزرگ‌نمایی نسخهٔ اندروید">
+          <span class="display"><img src="assets/android-light.png" alt="نمای برنامهٔ کهربا در اندروید" width="390" height="824"></span>
+        </button>
+      </div>
+    </section>
+  </main>
+  <dialog aria-label="پیش‌نمایش برنامه">
+    <button aria-label="بستن" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+    <img alt="">
+  </dialog>
+  <dialog id="versions" aria-labelledby="version-title" aria-describedby="bit-question">
+    <section>
+      <button type="button" aria-label="بستن" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+      <h3 id="version-title"></h3>
+      <p id="bit-question" data-en="Which version do you need?">کدام نسخه را می‌خواهید؟</p>
+      <div class="bits">
+        <a download><svg aria-hidden="true"><use href="#download"/></svg><b data-en="64-bit">۶۴ بیتی</b><small dir="ltr"></small></a>
+        <a download><svg aria-hidden="true"><use href="#download"/></svg><b data-en="32-bit">۳۲ بیتی</b><small dir="ltr"></small></a>
+      </div>
+      <p class="compatibility"></p>
+    </section>
+  </dialog>
+</body>
+</html>

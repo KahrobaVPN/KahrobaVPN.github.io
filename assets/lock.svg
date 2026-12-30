@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 7 9">
+  <style>svg{fill:#241e14}@media(prefers-color-scheme:dark){svg{fill:#f3e8cc}}</style>
+  <path d="
+    M2 0h.89v.89h-.89ZM3 0h.89v.89h-.89ZM4 0h.89v.89h-.89Z
+    M1 1h.89v.89h-.89ZM5 1h.89v.89h-.89Z
+    M1 2h.89v.89h-.89ZM5 2h.89v.89h-.89Z
+    M1 3h.89v.89h-.89ZM5 3h.89v.89h-.89Z
+    M0 4h.89v.89h-.89ZM1 4h.89v.89h-.89ZM2 4h.89v.89h-.89ZM3 4h.89v.89h-.89ZM4 4h.89v.89h-.89ZM5 4h.89v.89h-.89ZM6 4h.89v.89h-.89Z
+    M0 5h.89v.89h-.89ZM1 5h.89v.89h-.89ZM2 5h.89v.89h-.89ZM4 5h.89v.89h-.89ZM5 5h.89v.89h-.89ZM6 5h.89v.89h-.89Z
+    M0 6h.89v.89h-.89ZM1 6h.89v.89h-.89ZM2 6h.89v.89h-.89ZM4 6h.89v.89h-.89ZM5 6h.89v.89h-.89ZM6 6h.89v.89h-.89Z
+    M0 7h.89v.89h-.89ZM1 7h.89v.89h-.89ZM2 7h.89v.89h-.89ZM3 7h.89v.89h-.89ZM4 7h.89v.89h-.89ZM5 7h.89v.89h-.89ZM6 7h.89v.89h-.89Z
+    M0 8h.89v.89h-.89ZM1 8h.89v.89h-.89ZM2 8h.89v.89h-.89ZM3 8h.89v.89h-.89ZM4 8h.89v.89h-.89ZM5 8h.89v.89h-.89ZM6 8h.89v.89h-.89Z"/>
+</svg>

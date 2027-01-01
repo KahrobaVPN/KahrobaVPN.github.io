@@ -77,12 +77,12 @@ dialog.addEventListener('click', e => {
 const versions = document.getElementById('versions')
 const builds = {
   android: [
-    ['APK · ARM64', 'Kahroba-Android-1.0.0-arm64.apk'],
-    ['APK · ARMv7', 'Kahroba-Android-1.0.0-armv7.apk']
+    ['APK · ARM64', 'Kahroba-Android-1.1.0-arm64.apk'],
+    ['APK · ARMv7', 'Kahroba-Android-1.1.0-armv7.apk']
   ],
   windows: [
-    ['EXE · x64', 'Kahroba-Setup-1.0.0.exe'],
-    ['EXE · x86', 'Kahroba-Setup-1.0.0-x86.exe']
+    ['EXE · x64', 'Kahroba-Setup-1.1.0.exe'],
+    ['EXE · x86', 'Kahroba-Setup-1.1.0-x86.exe']
   ]
 }
 document.querySelectorAll('[data-platform]').forEach(button => {
